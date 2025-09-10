@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora 2.0</title>
+</head>
+<body>
+    <main>
+        <h1>Calculadora 2.0</h1>
+        <div class="calculadora">
+            <h2 class="resultado" id="pResultado"></h2>
+            <section class="layout">
+                <div><button onclick='GuardarResultado()' id= "M+">M+</button></div>
+                <div><button onclick='IngresarResultado()' id= "M">M</button></div>
+                <div class="colSpan2"><button onclick='Borrar()' id= "borrar"><=</button></div>
+                <div><button onclick='MostrarCalculo(7)' id= "7">7</button></div>
+                <div><button onclick='MostrarCalculo(8)' id= "8">8</button></div>
+                <div><button onclick='MostrarCalculo(9)' id= "9">9</button></div>
+                <div><button onclick='MostrarCalculo(undefined, "dividir")' id= "dividir" >/</button></div>
+                <div><button onclick='MostrarCalculo(4)' id= "4">4</button></div>
+                <div><button onclick='MostrarCalculo(5)' id= "5">5</button></div>
+                <div><button onclick='MostrarCalculo(6)' id= "6">6</button></div>
+                <div><button onclick='MostrarCalculo(undefined, "mult")' id= "mult" >*</button></div>
+                <div><button onclick='MostrarCalculo(1)' id= "1">1</button></div>
+                <div><button onclick='MostrarCalculo(2)' id= "2">2</button></div>
+                <div><button onclick='MostrarCalculo(3)' id= "3">3</button></div>
+                <div><button onclick='MostrarCalculo(undefined, "restar")' id= "restar" >-</button></div>
+                <div><button onclick='MostrarCalculo(0)' id= "0">0</button></div>
+                <div class="colSpan2"><button onclick='Resolver()' id= "igual" >=</button></div>
+                <div><button onclick='MostrarCalculo(undefined, "sumar")' id= "sumar" >+</button></div>
+              </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
